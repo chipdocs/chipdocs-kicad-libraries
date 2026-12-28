@@ -1,8 +1,8 @@
 # ChipDocs KiCad 7 / 8 / 9 Open-Hardware Library
 
-![Verified Parts](https://img.shields.io/badge/Verified_Components-17,260-0284c7?style=flat-square) ![Manufacturers](https://img.shields.io/badge/Manufacturers-60+-0f172a?style=flat-square) ![KiCad](https://img.shields.io/badge/KiCad-7%20%7C%208%20%7C%209-1e40af?style=flat-square) ![License](https://img.shields.io/badge/License-CERN--OHL--P--2.0-10b981?style=flat-square)
+![Verified Parts](https://img.shields.io/badge/Verified_Components-17,529-0284c7?style=flat-square) ![Manufacturers](https://img.shields.io/badge/Manufacturers-66+-0f172a?style=flat-square) ![KiCad](https://img.shields.io/badge/KiCad-7%20%7C%208%20%7C%209-1e40af?style=flat-square) ![License](https://img.shields.io/badge/License-CERN--OHL--P--2.0-10b981?style=flat-square)
 
-> Verified **KiCad 7/8/9 footprints (`.kicad_mod`)**, **IEEE-315 schematic symbols (`.kicad_sym`)**, and **parametric 3D STEP AP214 models** for **17,260+ components** — powered by **[chipdocs.org](https://chipdocs.org)**.
+> Verified **KiCad 7/8/9 footprints (`.kicad_mod`)**, **IEEE-315 schematic symbols (`.kicad_sym`)**, and **parametric 3D STEP AP214 models** for **17,529+ components** — powered by **[chipdocs.org](https://chipdocs.org)**.
 
 ### Quick Install Inside KiCad
 - Install our official KiCad Plugin: **[chipdocs/chipdocs-kicad-plugin](https://github.com/chipdocs/chipdocs-kicad-plugin)**
@@ -22,9 +22,9 @@
 | Part Number (MPN) | Manufacturer | Package | Pins | Interactive 2D/3D | Direct CAD | Equivalents |
 | :--- | :--- | :--- | :---: | :--- | :---: | :--- |
 | **STM32F103VGT6** | STMicroelectronics | `LQFP-100(14x14)` | 100 | [![STM32F103VGT6](https://chipdocs.org/badge/STM32F103VGT6.svg)](https://chipdocs.org/parts/STM32F103VGT6/ST/view-part) | [KiCad .ZIP](https://chipdocs.org/api/v1/assets/C8305/cleanroom/kicad.zip) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103VGT6) |
+| **STM32F103VBT6+TD** | Generic | `LQFP-100_L14.0-W14.0-P0.50-LS16.0-TL_1` | 100 | [![STM32F103VBT6+TD](https://chipdocs.org/badge/STM32F103VBT6-TD.svg)](https://chipdocs.org/parts/STM32F103VBT6-TD/Generic/view-part) | [KiCad .ZIP](https://chipdocs.org/api/v1/assets/C53327628/cleanroom/kicad.zip) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103VBT6-TD) |
 | **STM32F103C4T6A** | STMicroelectronics | `LQFP-48(7x7)` | 48 | [![STM32F103C4T6A](https://chipdocs.org/badge/STM32F103C4T6A.svg)](https://chipdocs.org/parts/STM32F103C4T6A/ST/view-part) | [KiCad .ZIP](https://chipdocs.org/api/v1/assets/C1337116/cleanroom/kicad.zip) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103C4T6A) |
 | **STM32F103ZDH6** | STMicroelectronics | `LFBGA-144` | 144 | [![STM32F103ZDH6](https://chipdocs.org/badge/STM32F103ZDH6.svg)](https://chipdocs.org/parts/STM32F103ZDH6/ST/view-part) | [KiCad .ZIP](https://chipdocs.org/api/v1/assets/C2965450/cleanroom/kicad.zip) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103ZDH6) |
-| **STM32F103ZGH6** | STMicroelectronics | `LFBGA-144` | 144 | [![STM32F103ZGH6](https://chipdocs.org/badge/STM32F103ZGH6.svg)](https://chipdocs.org/parts/STM32F103ZGH6/ST/view-part) | [KiCad .ZIP](https://chipdocs.org/api/v1/assets/C1337154/cleanroom/kicad.zip) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F103ZGH6) |
 | **STM32F407ZGT6TR** | STMicroelectronics | `LQFP-144(20x20)` | 144 | [![STM32F407ZGT6TR](https://chipdocs.org/badge/STM32F407ZGT6TR.svg)](https://chipdocs.org/parts/STM32F407ZGT6TR/ST/view-part) | [KiCad .ZIP](https://chipdocs.org/api/v1/assets/C1340481/cleanroom/kicad.zip) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F407ZGT6TR) |
 | **STM32F400CBT6** | STMicroelectronics | `LQFP-48(7x7)` | 48 | [![STM32F400CBT6](https://chipdocs.org/badge/STM32F400CBT6.svg)](https://chipdocs.org/parts/STM32F400CBT6/ST/view-part) | [KiCad .ZIP](https://chipdocs.org/api/v1/assets/C2874817/cleanroom/kicad.zip) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F400CBT6) |
 | **STM32F427IIT6** | STMicroelectronics | `LQFP-176(24x24)` | 176 | [![STM32F427IIT6](https://chipdocs.org/badge/STM32F427IIT6.svg)](https://chipdocs.org/parts/STM32F427IIT6/ST/view-part) | [KiCad .ZIP](https://chipdocs.org/api/v1/assets/C2969761/cleanroom/kicad.zip) | [Drop-In Alts](https://chipdocs.org/equivalents/STM32F427IIT6) |
